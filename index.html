@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14213d">
+<title>ETF 10년 순위</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="icons/icon-192.png" width="30" height="30" alt=""><b>ETF 10년 순위</b> <span class="ver" id="ver"></span></div>
+  <p class="notice">AI 데이터센터 중심 · 10년 성장 힘과 안정성으로 보는 <b>공부용</b> 순위입니다. 매수 추천이 아닙니다.</p>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab on" data-tab="rank">🏆 순위</button>
+  <button class="tab" data-tab="map">🗺️ 분야</button>
+  <button class="tab" data-tab="mine">🎚️ 내 기준</button>
+  <button class="tab" data-tab="info">ℹ️ 설명</button>
+</nav>
+
+<main>
+  <section id="tab-rank">
+    <div class="card">
+      <span class="lbl">기준 고르기</span>
+      <div class="chips" id="presets"></div>
+      <span class="lbl" style="margin-top:10px">시장</span>
+      <div class="chips" id="markets"></div>
+      <span class="lbl" style="margin-top:10px">분야</span>
+      <div class="chips" id="themes"></div>
+      <input id="q" type="search" placeholder="이름·종목 코드로 찾기 (예: 전력, SMH, 487230)" style="margin-top:10px">
+      <p class="muted small" id="stamp"></p>
+    </div>
+    <div id="list"></div>
+  </section>
+
+  <section id="tab-map" hidden>
+    <div class="card">
+      <h2>AI 데이터센터 10년 분야 지도</h2>
+      <p class="muted small">성장 힘과 10년 안정성(각 1~5)을 같은 비중으로 합친 순서입니다. 숫자 출처는 아래 '설명' 탭에 있습니다.</p>
+      <div id="chain"></div>
+    </div>
+    <div id="mapList"></div>
+  </section>
+
+  <section id="tab-mine" hidden>
+    <div class="card">
+      <h2>내 기준으로 순위 매기기</h2>
+      <p class="muted small">막대를 움직이면 바로 순위가 바뀝니다. 합이 100이 아니어도 비율로 계산합니다.</p>
+      <div id="sliders"></div>
+      <button class="btn block" id="useMine">이 기준으로 순위 보기</button>
+    </div>
+    <div id="mineTop"></div>
+  </section>
+
+  <section id="tab-info" hidden>
+    <div class="card" id="infoBody"></div>
+  </section>
+</main>
+
+<div class="sheet" id="sheet" hidden><div class="sheet-in" id="sheetIn"></div></div>
+<footer class="foot">무료 · 만든이 단디</footer>
+
+<script src="updater.js"></script>
+<script src="js/score.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
