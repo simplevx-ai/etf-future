@@ -85,51 +85,51 @@
     [
      "AAPL",
      "Apple Inc",
-     17.7
+     19.86
     ],
     [
      "NVDA",
      "NVIDIA Corp",
-     16.93
+     12.53
     ],
     [
      "MSFT",
      "Microsoft Corp",
-     12.2
+     12.46
     ],
     [
      "AVGO",
      "Broadcom Inc",
-     4.1
+     4.15
     ],
     [
      "MU",
      "Micron Technology Inc",
-     3.98
+     3.42
     ],
     [
      "AMD",
      "Advanced Micro Devices Inc",
-     3.26
+     3.06
     ],
     [
      "CSCO",
      "Cisco Systems Inc",
-     1.67
+     1.73
     ],
     [
      "PLTR",
      "Palantir Technologies Inc Ordinary Shares - Class A",
-     1.64
-    ],
-    [
-     "AMAT",
-     "Applied Materials Inc",
-     1.26
+     1.65
     ],
     [
      "PANW",
      "Palo Alto Networks Inc",
+     1.49
+    ],
+    [
+     "INTC",
+     "Intel Corp",
      1.22
     ]
    ],
@@ -137,7 +137,7 @@
     "ttm": 0.4726,
     "maxp": 0.147,
     "n": 4,
-    "ttm5": 0.4516,
+    "ttm5": 0.3654,
     "months": [
      3,
      6,
@@ -512,52 +512,52 @@
     [
      "META",
      "Meta Platforms Inc Class A",
-     10.01
+     9.97
     ],
     [
      "GOOGL",
      "Alphabet Inc Class A",
-     9.03
+     9.0
     ],
     [
      "AMD",
      "Advanced Micro Devices Inc",
-     8.65
+     8.61
     ],
     [
      "MU",
      "Micron Technology Inc",
-     7.19
+     7.16
     ],
     [
      "NVDA",
      "NVIDIA Corp",
-     7.11
+     7.08
     ],
     [
      "2454.TW",
      "MediaTek Inc",
-     3.93
+     3.91
     ],
     [
      "000660.KQ",
      "SK hynix Inc",
-     3.91
+     3.89
     ],
     [
      "INTC",
      "Intel Corp",
-     3.38
+     3.36
     ],
     [
      "ISRG",
      "Intuitive Surgical Inc",
-     3.04
+     3.03
     ],
     [
      "QCOM",
      "Qualcomm Inc",
-     2.81
+     2.8
     ]
    ],
    "div": {
@@ -770,13 +770,11 @@
     ]
    ],
    "div": {
-    "ttm": 0.593,
-    "maxp": 0.593,
-    "n": 1,
+    "ttm": 0.0,
+    "maxp": null,
+    "n": 0,
     "ttm5": null,
-    "months": [
-     12
-    ],
+    "months": [],
     "first": "2025-06-16"
    },
    "yld": 0.0168
@@ -980,9 +978,9 @@
     ]
    ],
    "div": {
-    "ttm": 0.6153,
+    "ttm": 0.47,
     "maxp": 0.198,
-    "n": 5,
+    "n": 4,
     "ttm5": 0.3664,
     "months": [
      3,
@@ -1342,9 +1340,9 @@
     ]
    ],
    "div": {
-    "ttm": 1.622,
+    "ttm": 1.223,
     "maxp": 0.702,
-    "n": 5,
+    "n": 4,
     "ttm5": 0.189,
     "months": [
      3,
@@ -1582,59 +1580,59 @@
     [
      "NEE",
      "NextEra Energy Inc",
-     11.51
+     11.73
     ],
     [
      "SO",
      "Southern Co",
-     6.97
+     7.18
     ],
     [
      "DUK",
      "Duke Energy Corp",
-     6.55
+     6.75
     ],
     [
      "CEG",
      "Constellation Energy Corp",
-     5.41
+     4.92
     ],
     [
      "AEP",
      "American Electric Power Co Inc",
-     4.67
+     4.57
     ],
     [
      "D",
      "Dominion Energy Inc",
-     3.86
-    ],
-    [
-     "SRE",
-     "Sempra",
-     3.71
+     3.96
     ],
     [
      "ETR",
      "Entergy Corp",
-     3.39
+     3.41
     ],
     [
      "XEL",
      "Xcel Energy Inc",
-     3.29
+     3.34
+    ],
+    [
+     "SRE",
+     "Sempra",
+     3.2
     ],
     [
      "EXC",
      "Exelon Corp",
-     3.11
+     3.14
     ]
    ],
    "div": {
     "ttm": 5.199,
     "maxp": 1.363,
     "n": 4,
-    "ttm5": 5.554,
+    "ttm5": 4.224,
     "months": [
      3,
      6,
@@ -1775,9 +1773,9 @@
     ]
    ],
    "div": {
-    "ttm": 1.699,
-    "maxp": 1.354,
-    "n": 5,
+    "ttm": 0.345,
+    "maxp": 0.108,
+    "n": 4,
     "ttm5": 0.702,
     "months": [
      3,
@@ -2859,9 +2857,9 @@
     ]
    ],
    "div": {
-    "ttm": 1.31,
-    "maxp": 0.3,
-    "n": 5,
+    "ttm": 1.01,
+    "maxp": 0.293,
+    "n": 4,
     "ttm5": 0.688,
     "months": [
      3,
@@ -3078,7 +3076,7 @@
     "ttm": 1.109,
     "maxp": 0.332,
     "n": 4,
-    "ttm5": 0.792,
+    "ttm5": 1.049,
     "months": [
      3,
      6,
@@ -3148,9 +3146,9 @@
     ]
    ],
    "div": {
-    "ttm": 0.344,
+    "ttm": 0.289,
     "maxp": 0.098,
-    "n": 5,
+    "n": 4,
     "ttm5": 0.359,
     "months": [
      3,
@@ -3504,9 +3502,9 @@
     ]
    ],
    "div": {
-    "ttm": 4.527,
+    "ttm": 4.49,
     "maxp": 4.483,
-    "n": 3,
+    "n": 2,
     "ttm5": 0.233,
     "months": [
      6,
