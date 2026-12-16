@@ -4,7 +4,11 @@ import json, sys, time, datetime, pathlib
 import yfinance as yf
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 seed = json.loads((ROOT / 'data' / 'etf_seed.json').read_text(encoding='utf-8'))
+# 전에 받은 자료(실패한 종목은 이것을 그대로 둔다)
+prev_f = ROOT / 'data' / 'us_info.json'
+prev = json.loads(prev_f.read_text(encoding='utf-8')).get('etfs', {}) if prev_f.exists() else {}
 out = {}
+fail = []
 for s in seed:
     if s['market'] != 'US':
         continue
@@ -42,6 +46,14 @@ for s in seed:
             break
         except Exception as e:
             print(t, 'retry', e, file=sys.stderr); time.sleep(2 + k * 2)
+    if t not in out or not out[t].get('name'):
+        fail.append(t)
+        if t in prev: out[t] = prev[t]
+    elif not out[t].get('hold') and prev.get(t, {}).get('hold'):
+        out[t]['hold'] = prev[t]['hold']  # 상위 종목만 못 받았으면 전 것 유지
     time.sleep(0.4)
+us_n = sum(1 for s in seed if s['market'] == 'US')
+if len(fail) > us_n // 2:
+    print(f'실패가 너무 많아({len(fail)}/{us_n}) 저장하지 않음', file=sys.stderr); sys.exit(1)
 (ROOT / 'data' / 'us_info.json').write_text(json.dumps({'checked': datetime.date.today().isoformat(), 'src': 'Yahoo Finance (yfinance)', 'etfs': out}, ensure_ascii=False, indent=1), encoding='utf-8')
-print('saved', len(out), file=sys.stderr)
+print('saved', len(out), 'failed(kept old):', ','.join(fail) or '-', file=sys.stderr)

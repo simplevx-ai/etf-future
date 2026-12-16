@@ -1,6 +1,6 @@
 // ETF 장투 프로젝트 — 화면. 자료는 data/etfs.json(가격·보수·크기·배당·상위 10종목)과 data/themes.json(분야 점수·이유·위험).
 (function () {
-  const VERSION = '0.2.0';
+  const VERSION = '0.2.1';
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const pc = (v, d = 1) => (v == null ? '자료 없음' : `${v > 0 ? '▲' : v < 0 ? '▼' : ''}${(Math.abs(v) * 100).toFixed(d)}%`);
@@ -292,7 +292,7 @@
 
       <h3>꼭 알아 둘 것</h3>
       <ul class="small"><li>공부용 도구이며 매수·매도 추천이 아닙니다.</li><li>국내 테마 ETF는 몇 종목에 몰린 경우가 많아 크게 흔들릴 수 있습니다.</li><li>분야 점수(성장·안정 1~5)는 조사로 정한 공부용 기준이라 틀릴 수 있습니다.</li></ul>
-      <h3>앱 정보</h3><p>v${VERSION} · 가격 자료 ${esc((D.built || '').slice(0, 10))} · ETF ${D.etfs.length}개${D.missing && D.missing.length ? ` (가격 못 받음 ${esc(D.missing.join(', '))})` : ''}</p>
+      <h3>앱 정보</h3><p>v${VERSION} · 가격 자료 ${esc(new Date(D.built).toLocaleString('ko-KR', { dateStyle: 'medium', timeStyle: 'short' }))} · ETF ${D.etfs.length}개${D.missing && D.missing.length ? ` (가격 못 받음 ${esc(D.missing.join(', '))})` : ''}${D.stale && D.stale.length ? ` (이번에 못 받아 전 자료 유지: ${esc(D.stale.join(', '))})` : ''}</p><p class="small muted">자료는 매일 아침 7시 30분, 평일 오후 4시 30분에 저절로 새로 받습니다(깃허브가 돌림).</p>
       ${window.updButton ? window.updButton(VERSION) : ''}`;
   }
 

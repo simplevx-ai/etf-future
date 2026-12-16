@@ -1,0 +1,38 @@
+# 매일 ETF 자료(data/*.json)를 다시 받아 저장한다. 깃허브가 돌려 주므로 PC를 켜 둘 필요 없음.
+name: ETF 자료 매일 갱신
+on:
+  schedule:
+    - cron: '30 22 * * *'   # 한국 시각 매일 07:30 (미국 장 마감 뒤)
+    - cron: '30 7 * * 1-5'  # 한국 시각 월~금 16:30 (국내 장 마감 뒤)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: etf-data
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install yfinance==1.8.0
+      - name: 미국 ETF 정보(보수·크기·상위 10·배당)
+        run: python -I tools/fetch_us_info.py
+        continue-on-error: true   # 실패해도 전에 받은 정보로 가격은 새로 계산
+      - name: 가격·국내 ETF 자료
+        run: node tools/build-data.mjs
+      - run: node tools/test.cjs
+      - name: 바뀐 자료 저장
+        run: |
+          git config user.name "simplevx-ai"
+          git config user.email "358262813+simplevx-ai@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "자료 갱신 $(date -u +%F)"
+          git push

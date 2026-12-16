@@ -23,3 +23,6 @@ node tools/test.cjs         # 자체 시험
 - 🧺 비교 탭: 비교표, 바구니 지난 기록(1월마다 비중 맞춤), 겹치는 짝, 핵심 회사 비중
 - 설명: 장투 세금 표, 빠지기 쉬운 것 점검표 12개, 검토 결과
 - 자료 다시 만들기: `python -I tools/fetch_us_info.py` → `node tools/build-data.mjs`
+
+## v0.2.1 (2026-12-16)
+- 자료 매일 자동 갱신(.github/workflows/data.yml): 매일 07:30, 평일 16:30(한국 시각). 실패한 종목은 전 자료 유지.

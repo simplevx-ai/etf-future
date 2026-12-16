@@ -103,6 +103,8 @@ async function main() {
     const f = k.split(' ')[0]; if (f) first[f] = first[f] === undefined || first[f] === sk ? sk : null;
   }
   const lookup = (nm) => { const k = nameKey(nm); return NAME_ALIAS[k] || idx[k] || (first[k.split(' ')[0]] || null) || 'N:' + k; };
+  const prevFile = join(ROOT, 'data', 'etfs.json');
+  const prev = existsSync(prevFile) ? Object.fromEntries((JSON.parse(readFileSync(prevFile, 'utf8')).etfs || []).map((e) => [e.t, e])) : {};
   const fx = await get('https://query1.finance.yahoo.com/v8/finance/chart/KRW=X?range=5d&interval=1d');
   const krw = fx?.chart?.result?.[0]?.meta?.regularMarketPrice || null;
   const out = [];
@@ -164,10 +166,14 @@ async function main() {
       ...(M || { years: null, r1m: null, r3m: null, r6m: null, cagr1: null, cagr3: null, cagr5: null, cagr10: null, vol: null, mdd: null, last: null, from: null, to: null, m0: null, m: [] }),
       priceCur: r?.meta?.currency || null, ok: !!M
     });
+    // 가격을 못 받았으면 전에 만든 자료를 그대로 둔다(빈칸으로 덮지 않음)
+    if (!M && prev[s.ticker]?.ok) { out[out.length - 1] = { ...prev[s.ticker], stale: true }; }
     process.stdout.write(`${M ? 'o' : 'x'}${H.length} ${s.ticker}  `);
     await sleep(250);
   }
-  const file = { built: new Date().toISOString(), krw, count: out.length, missing: out.filter((e) => !e.ok).map((e) => e.t), etfs: out };
+  const stale = out.filter((e) => e.stale).map((e) => e.t);
+  if (stale.length > out.length / 2) { console.error(`\n가격 실패가 너무 많아(${stale.length}/${out.length}) 저장하지 않음`); process.exit(1); }
+  const file = { built: new Date().toISOString(), krw: krw || prev.krw || null, count: out.length, missing: out.filter((e) => !e.ok).map((e) => e.t), stale, etfs: out };
   writeFileSync(join(ROOT, 'data', 'etfs.json'), JSON.stringify(file));
   console.log(`\n저장: ${out.length}개, 가격 못 받음 ${file.missing.length}개 ${file.missing.join(',')}`);
 }
