@@ -1,6 +1,6 @@
 {
-  "name": "ETF 10년 순위",
-  "short_name": "ETF 10년",
+  "name": "ETF 장투 프로젝트",
+  "short_name": "ETF 장투",
   "description": "AI 데이터센터 중심, 10년 성장 힘과 안정성으로 ETF 순위를 보는 공부용 앱",
   "start_url": "./",
   "scope": "./",
