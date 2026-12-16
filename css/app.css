@@ -42,7 +42,7 @@ input:focus { outline: 2px solid var(--mint); border-color: var(--mint); }
 .bars { display: grid; grid-template-columns: 104px 1fr 30px; gap: 2px 8px; font-size: 12px; align-items: center; }
 .bar { height: 7px; background: #edf0f5; border-radius: 4px; overflow: hidden; }
 .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--mint), var(--navy)); }
-.nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 8px; font-size: 12px; }
+.nums { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin-top: 8px; font-size: 12px; }
 .nums div { background: #f7f9fc; border-radius: 8px; padding: 5px 6px; }
 .nums b { display: block; font-size: 14px; }
 .up { color: var(--up); } .down { color: var(--down); }
@@ -68,4 +68,19 @@ table.kv td { padding: 5px 4px; border-bottom: 1px solid var(--line); }
 table.kv td:first-child { color: var(--muted); width: 42%; }
 .foot { text-align: center; color: var(--muted); font-size: 12px; margin-top: 16px; }
 a { color: #1e6fd9; }
-@media (max-width: 520px) { .nums { grid-template-columns: repeat(2, 1fr); } .tab { font-size: 13px; } }
+@media (max-width: 520px) { .nums { grid-template-columns: repeat(3, 1fr); } .tab { font-size: 12.5px; padding: 9px 2px; } }
+.tag.new { background: #fff4cc; color: #8a6100; }
+ul.easy { padding-left: 18px; margin: 4px 0; } ul.easy li { margin: 5px 0; }
+ol.hold { padding-left: 22px; margin: 4px 0; font-size: 13.5px; }
+.addrow { display: flex; gap: 6px; margin: 6px 0 8px; } .addrow input { flex: 1; }
+.bkrow { display: grid; grid-template-columns: 1fr 64px 40px 36px; gap: 6px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+.bkrow input { padding: 6px; text-align: right; }
+.btn.x { padding: 4px 8px; }
+.btn:disabled { opacity: .6; }
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table.cmp { border-collapse: collapse; font-size: 12.5px; white-space: nowrap; }
+table.cmp th, table.cmp td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: right; }
+table.cmp th:first-child, table.cmp td:first-child { text-align: left; position: sticky; left: 0; background: #fff; }
+table.cmp th { color: var(--muted); font-weight: 600; }
+.chk { display: flex; gap: 6px; align-items: center; margin-top: 8px; font-size: 13.5px; } .chk input { width: auto; }
+.ok { color: #1a7f5a; }

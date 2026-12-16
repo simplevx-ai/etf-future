@@ -19,6 +19,7 @@
 <nav class="tabs" role="tablist">
   <button class="tab on" data-tab="rank">🏆 순위</button>
   <button class="tab" data-tab="map">🗺️ 분야</button>
+  <button class="tab" data-tab="bk">🧺 비교</button>
   <button class="tab" data-tab="mine">🎚️ 내 기준</button>
   <button class="tab" data-tab="info">ℹ️ 설명</button>
 </nav>
@@ -30,8 +31,14 @@
       <div class="chips" id="presets"></div>
       <span class="lbl" style="margin-top:10px">시장</span>
       <div class="chips" id="markets"></div>
-      <span class="lbl" style="margin-top:10px">분야</span>
+      <span class="lbl" style="margin-top:10px">큰 분야</span>
+      <div class="chips" id="groups"></div>
+      <span class="lbl" style="margin-top:10px">작은 분야</span>
       <div class="chips" id="themes"></div>
+      <span class="lbl" style="margin-top:10px">줄 세우기</span>
+      <div class="chips" id="sorts"></div>
+      <span class="lbl" style="margin-top:10px">기록 길이</span>
+      <div class="chips" id="longs"></div>
       <input id="q" type="search" placeholder="이름·종목 코드로 찾기 (예: 전력, SMH, 487230)" style="margin-top:10px">
       <p class="muted small" id="stamp"></p>
     </div>
@@ -44,7 +51,25 @@
       <p class="muted small">성장 힘과 10년 안정성(각 1~5)을 같은 비중으로 합친 순서입니다. 숫자 출처는 아래 '설명' 탭에 있습니다.</p>
       <div id="chain"></div>
     </div>
+    <div class="card" id="keyCo"></div>
     <div id="mapList"></div>
+  </section>
+
+  <section id="tab-bk" hidden>
+    <div class="card">
+      <h2>🧺 ETF 비교·바구니</h2>
+      <p class="muted small">여러 ETF를 나란히 비교하고, 비중대로 섞었을 때 지난 기록·겹침·배당을 봅니다. 공부용 계산이며 추천이 아닙니다.</p>
+      <div class="chips" style="margin:8px 0">
+        <button class="chip" id="bkPaste">붙여넣은 예시 7개(비중 포함)</button>
+        <button class="chip" id="bkFirst">먼저 비교 6개</button>
+        <button class="chip" id="bkClear">비우기</button>
+      </div>
+      <div class="addrow"><input id="bkIn" list="bkOpts" placeholder="종목 코드로 더하기 (예: SMH, 487230)"><button class="btn primary" id="bkAdd">더하기</button></div>
+      <datalist id="bkOpts"></datalist>
+      <div id="bkRows"></div>
+      <p class="small muted">비중 칸 숫자를 바꾸면 바로 다시 계산합니다(합이 100이 아니어도 비율로 계산).</p>
+    </div>
+    <div id="bkOut"></div>
   </section>
 
   <section id="tab-mine" hidden>

@@ -1,0 +1,3589 @@
+{
+ "checked": "2026-12-16",
+ "src": "Yahoo Finance (yfinance)",
+ "etfs": {
+  "QQQ": {
+   "name": "Invesco QQQ Trust",
+   "issuer": "Invesco",
+   "exp": 0.18,
+   "aum": 462439645184,
+   "inc": "1999-03-10",
+   "hold": [
+    [
+     "AAPL",
+     "Apple Inc",
+     8.8
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     6.26
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     6.16
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     4.76
+    ],
+    [
+     "TSLA",
+     "Tesla Inc",
+     3.7
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.67
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     3.29
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     3.21
+    ],
+    [
+     "WMT",
+     "Walmart Inc",
+     2.97
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     2.95
+    ]
+   ],
+   "div": {
+    "ttm": 3.091,
+    "maxp": 0.813,
+    "n": 4,
+    "ttm5": 1.767,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2003-12-24"
+   },
+   "yld": 0.0047
+  },
+  "VGT": {
+   "name": "Vanguard Information Technology Index Fund ETF Shares",
+   "issuer": "Vanguard",
+   "exp": 0.09,
+   "aum": 152907317248,
+   "inc": "2004-01-26",
+   "hold": [
+    [
+     "AAPL",
+     "Apple Inc",
+     17.7
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     16.93
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     12.2
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     4.1
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.98
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     3.26
+    ],
+    [
+     "CSCO",
+     "Cisco Systems Inc",
+     1.67
+    ],
+    [
+     "PLTR",
+     "Palantir Technologies Inc Ordinary Shares - Class A",
+     1.64
+    ],
+    [
+     "AMAT",
+     "Applied Materials Inc",
+     1.26
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     1.22
+    ]
+   ],
+   "div": {
+    "ttm": 0.4726,
+    "maxp": 0.147,
+    "n": 4,
+    "ttm5": 0.4516,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2004-12-22"
+   },
+   "yld": 0.0044
+  },
+  "XLK": {
+   "name": "State Street Technology Select Sector SPDR ETF",
+   "issuer": "State Street Investment Management",
+   "exp": 0.08,
+   "aum": 110050762752,
+   "inc": "1998-12-16",
+   "hold": [
+    [
+     "AAPL",
+     "Apple Inc",
+     17.38
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     12.42
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     12.17
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     5.19
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     4.25
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.48
+    ],
+    [
+     "PLTR",
+     "Palantir Technologies Inc Ordinary Shares - Class A",
+     2.64
+    ],
+    [
+     "CSCO",
+     "Cisco Systems Inc",
+     2.63
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     2.24
+    ],
+    [
+     "INTC",
+     "Intel Corp",
+     2.0
+    ]
+   ],
+   "div": {
+    "ttm": 0.836,
+    "maxp": 0.228,
+    "n": 4,
+    "ttm5": 0.552,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "1999-12-17"
+   },
+   "yld": 0.0052
+  },
+  "AIQ": {
+   "name": "Global X Artificial Intelligence & Technology ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.68,
+   "aum": 9145401344,
+   "inc": "2018-05-11",
+   "hold": [
+    [
+     "PLTR",
+     "Palantir Technologies Inc Ordinary Shares - Class A",
+     4.16
+    ],
+    [
+     "TSLA",
+     "Tesla Inc",
+     3.95
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     3.89
+    ],
+    [
+     "SPCX",
+     "Space Exploration Technologies Corp Class A",
+     3.56
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     3.38
+    ],
+    [
+     "AAPL",
+     "Apple Inc",
+     3.36
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     3.19
+    ],
+    [
+     "ANT",
+     "Anthropic, PBC Ordinary Shares - Class A",
+     3.12
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     2.83
+    ],
+    [
+     "ORCL",
+     "Oracle Corp",
+     2.8
+    ]
+   ],
+   "div": {
+    "ttm": 0.045,
+    "maxp": 0.045,
+    "n": 1,
+    "ttm5": 0.091,
+    "months": [
+     12
+    ],
+    "first": "2018-12-28"
+   },
+   "yld": 0.0008
+  },
+  "BOTZ": {
+   "name": "Global X Robotics & Artificial Intelligence ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.68,
+   "aum": 2793177600,
+   "inc": "2016-09-12",
+   "hold": [
+    [
+     "ISRG",
+     "Intuitive Surgical Inc",
+     10.36
+    ],
+    [
+     "6861.T",
+     "Keyence Corp",
+     8.68
+    ],
+    [
+     "6954.T",
+     "Fanuc Corp",
+     8.54
+    ],
+    [
+     "ABBN.SW",
+     "ABB Ltd",
+     7.56
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     6.11
+    ],
+    [
+     "6273.T",
+     "SMC Corp",
+     4.59
+    ],
+    [
+     "300124.SZ",
+     "Shenzhen Inovance Technology Co Ltd Class A",
+     3.14
+    ],
+    [
+     "6383.T",
+     "Daifuku Co Ltd",
+     3.03
+    ],
+    [
+     "TSLA",
+     "Tesla Inc",
+     2.61
+    ],
+    [
+     "277810.KQ",
+     "Rainbow Robotics Ordinary Shares",
+     2.44
+    ]
+   ],
+   "div": {
+    "ttm": 0.176,
+    "maxp": 0.158,
+    "n": 2,
+    "ttm5": 0.059,
+    "months": [
+     6,
+     12
+    ],
+    "first": "2016-12-28"
+   },
+   "yld": 0.0057
+  },
+  "ROBO": {
+   "name": "Robo Global Robotics and Automation Index ETF",
+   "issuer": "Robo Global",
+   "exp": 0.95,
+   "aum": 1728423424,
+   "inc": "2013-10-22",
+   "hold": [
+    [
+     "ISRG",
+     "Intuitive Surgical Inc",
+     2.38
+    ],
+    [
+     "PTC",
+     "PTC Inc",
+     2.03
+    ],
+    [
+     "6954.T",
+     "Fanuc Corp",
+     1.84
+    ],
+    [
+     "EMR",
+     "Emerson Electric Co",
+     1.8
+    ],
+    [
+     "ROK",
+     "Rockwell Automation Inc",
+     1.77
+    ],
+    [
+     "JBTM",
+     "JBT Marel Corp",
+     1.7
+    ],
+    [
+     "G1A.DE",
+     "GEA Group AG",
+     1.69
+    ],
+    [
+     "NDSN",
+     "Nordson Corp",
+     1.67
+    ],
+    [
+     "HEXA-B.ST",
+     "Hexagon AB Class B",
+     1.64
+    ],
+    [
+     "2317.TW",
+     "Hon Hai Precision Industry Co Ltd",
+     1.61
+    ]
+   ],
+   "div": {
+    "ttm": 0.292,
+    "maxp": 0.292,
+    "n": 1,
+    "ttm5": 0.119,
+    "months": [
+     12
+    ],
+    "first": "2014-12-16"
+   },
+   "yld": 0.0042
+  },
+  "CHAT": {
+   "name": "Roundhill Generative AI & Technology ETF",
+   "issuer": "Roundhill Investments",
+   "exp": 0.75,
+   "aum": 1443120768,
+   "inc": "2023-05-17",
+   "hold": [
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     5.97
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     5.25
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     4.95
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     4.9
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     4.87
+    ],
+    [
+     "NET",
+     "Cloudflare Inc",
+     4.22
+    ],
+    [
+     "ANT",
+     "Anthropic, PBC Ordinary Shares - Class A",
+     4.12
+    ],
+    [
+     "COHR",
+     "Coherent Corp",
+     3.74
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     3.7
+    ],
+    [
+     "CRWD",
+     "CrowdStrike Holdings Inc Class A",
+     3.64
+    ]
+   ],
+   "div": {
+    "ttm": 1.681,
+    "maxp": 1.681,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2025-12-29"
+   },
+   "yld": 0.024400001
+  },
+  "IGPT": {
+   "name": "Invesco AI and Next Gen Software ETF",
+   "issuer": "Invesco",
+   "exp": 0.57,
+   "aum": 1062894272,
+   "inc": "2005-06-23",
+   "hold": [
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     10.01
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     9.03
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     8.65
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     7.19
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     7.11
+    ],
+    [
+     "2454.TW",
+     "MediaTek Inc",
+     3.93
+    ],
+    [
+     "000660.KQ",
+     "SK hynix Inc",
+     3.91
+    ],
+    [
+     "INTC",
+     "Intel Corp",
+     3.38
+    ],
+    [
+     "ISRG",
+     "Intuitive Surgical Inc",
+     3.04
+    ],
+    [
+     "QCOM",
+     "Qualcomm Inc",
+     2.81
+    ]
+   ],
+   "div": {
+    "ttm": 0.0,
+    "maxp": null,
+    "n": 0,
+    "ttm5": 0.0573,
+    "months": [],
+    "first": "2014-12-19"
+   },
+   "yld": 0.0
+  },
+  "ARTY": {
+   "name": "iShares Future AI & Tech ETF",
+   "issuer": "iShares",
+   "exp": 0.47,
+   "aum": 3283830272,
+   "inc": "2018-06-26",
+   "hold": [
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     5.16
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     5.1
+    ],
+    [
+     "2330.TW",
+     "Taiwan Semiconductor Manufacturing Co Ltd",
+     4.95
+    ],
+    [
+     "ORCL",
+     "Oracle Corp",
+     4.1
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     3.91
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.7
+    ],
+    [
+     "035420.KS",
+     "NAVER Corp",
+     3.63
+    ],
+    [
+     "MRVL",
+     "Marvell Technology Inc",
+     3.63
+    ],
+    [
+     "IBM",
+     "International Business Machines Corp",
+     3.51
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     3.38
+    ]
+   ],
+   "div": {
+    "ttm": 0.043,
+    "maxp": 0.043,
+    "n": 1,
+    "ttm5": 0.999,
+    "months": [
+     6
+    ],
+    "first": "2018-09-26"
+   },
+   "yld": 0.0007
+  },
+  "THNQ": {
+   "name": "Robo Global Artificial Intelligence ETF",
+   "issuer": "Robo Global",
+   "exp": 0.68,
+   "aum": 389086368,
+   "inc": "2020-05-08",
+   "hold": [
+    [
+     "FROG",
+     "JFrog Ltd Ordinary Shares",
+     2.9
+    ],
+    [
+     "NET",
+     "Cloudflare Inc",
+     2.86
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     2.85
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     2.52
+    ],
+    [
+     "P",
+     "Everpure Inc Class A",
+     2.48
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     2.43
+    ],
+    [
+     "CRWD",
+     "CrowdStrike Holdings Inc Class A",
+     2.43
+    ],
+    [
+     "ADI",
+     "Analog Devices Inc",
+     2.33
+    ],
+    [
+     "TEM",
+     "Tempus AI Inc Class A common stock",
+     2.32
+    ],
+    [
+     "IOT",
+     "Samsara Inc Ordinary Shares - Class A",
+     2.32
+    ]
+   ],
+   "div": {
+    "ttm": 0.13,
+    "maxp": 0.13,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2025-12-30"
+   },
+   "yld": 0.0017
+  },
+  "BAI": {
+   "name": "iShares A.I. Innovation and Tech Active ETF",
+   "issuer": "iShares",
+   "exp": 0.55,
+   "aum": 11448133632,
+   "inc": "2024-10-21",
+   "hold": [
+    [
+     "ANT",
+     "Anthropic, PBC Ordinary Shares - Class A",
+     7.09
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     5.97
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     5.48
+    ],
+    [
+     "TSM",
+     "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     5.32
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     4.98
+    ],
+    [
+     "SPCX",
+     "Space Exploration Technologies Corp Class A",
+     4.17
+    ],
+    [
+     "SNOW",
+     "Snowflake Inc Ordinary Shares",
+     3.35
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     3.02
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     2.94
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     2.82
+    ]
+   ],
+   "div": {
+    "ttm": 0.593,
+    "maxp": 0.593,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2025-06-16"
+   },
+   "yld": 0.0168
+  },
+  "IVES": {
+   "name": "Dan IVES Wedbush AI Revolution ETF",
+   "issuer": "Wedbush Funds",
+   "exp": 0.75,
+   "aum": 774228672,
+   "inc": "2025-06-03",
+   "hold": [
+    [
+     "TSLA",
+     "Tesla Inc",
+     5.94
+    ],
+    [
+     "AAPL",
+     "Apple Inc",
+     5.87
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     5.62
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     5.21
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     4.91
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     4.78
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     4.65
+    ],
+    [
+     "TSM",
+     "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     4.39
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     4.2
+    ],
+    [
+     "IBM",
+     "International Business Machines Corp",
+     4.05
+    ]
+   ],
+   "div": {
+    "ttm": 0.131,
+    "maxp": 0.131,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2025-12-22"
+   },
+   "yld": 0.0038
+  },
+  "SMH": {
+   "name": "VanEck Semiconductor ETF",
+   "issuer": "VanEck",
+   "exp": 0.35,
+   "aum": 60126281728,
+   "inc": "2011-12-20",
+   "hold": [
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     17.67
+    ],
+    [
+     "TSM",
+     "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     9.91
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     6.41
+    ],
+    [
+     "TXN",
+     "Texas Instruments Inc",
+     6.36
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     5.35
+    ],
+    [
+     "QCOM",
+     "Qualcomm Inc",
+     5.02
+    ],
+    [
+     "ADI",
+     "Analog Devices Inc",
+     4.9
+    ],
+    [
+     "KLAC",
+     "KLA Corp",
+     4.55
+    ],
+    [
+     "ASML",
+     "ASML Holding NV ADR",
+     4.53
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     4.13
+    ]
+   ],
+   "div": {
+    "ttm": 1.105,
+    "maxp": 1.105,
+    "n": 1,
+    "ttm5": 0.751,
+    "months": [
+     12
+    ],
+    "first": "2012-12-24"
+   },
+   "yld": 0.0025
+  },
+  "SOXX": {
+   "name": "iShares Semiconductor ETF",
+   "issuer": "iShares",
+   "exp": 0.33,
+   "aum": 38023151616,
+   "inc": "2001-07-10",
+   "hold": [
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     8.89
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     8.57
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     7.05
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     6.76
+    ],
+    [
+     "INTC",
+     "Intel Corp",
+     6.47
+    ],
+    [
+     "TXN",
+     "Texas Instruments Inc",
+     5.33
+    ],
+    [
+     "QCOM",
+     "Qualcomm Inc",
+     4.9
+    ],
+    [
+     "ADI",
+     "Analog Devices Inc",
+     4.74
+    ],
+    [
+     "NXPI",
+     "NXP Semiconductors NV",
+     4.23
+    ],
+    [
+     "MPWR",
+     "Monolithic Power Systems Inc",
+     4.22
+    ]
+   ],
+   "div": {
+    "ttm": 0.4173,
+    "maxp": 0.1453,
+    "n": 4,
+    "ttm5": 0.3664,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2003-09-15"
+   },
+   "yld": 0.003
+  },
+  "SOXQ": {
+   "name": "Invesco PHLX Semiconductor ETF",
+   "issuer": "Invesco",
+   "exp": 0.19,
+   "aum": 2799740160,
+   "inc": "2021-06-11",
+   "hold": [
+    [
+     "AVGO",
+     "Broadcom Inc",
+     10.71
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     10.14
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     7.05
+    ],
+    [
+     "TXN",
+     "Texas Instruments Inc",
+     5.33
+    ],
+    [
+     "QCOM",
+     "Qualcomm Inc",
+     4.9
+    ],
+    [
+     "ADI",
+     "Analog Devices Inc",
+     4.74
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     4.44
+    ],
+    [
+     "TSM",
+     "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     4.3
+    ],
+    [
+     "KLAC",
+     "KLA Corp",
+     4.07
+    ],
+    [
+     "ASML",
+     "ASML Holding NV ADR",
+     3.8
+    ]
+   ],
+   "div": {
+    "ttm": 0.294,
+    "maxp": 0.084,
+    "n": 4,
+    "ttm5": 0.079,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2021-09-20"
+   },
+   "yld": 0.004
+  },
+  "PSI": {
+   "name": "Invesco Semiconductors ETF",
+   "issuer": "Invesco",
+   "exp": 0.55,
+   "aum": 1659474432,
+   "inc": "2005-06-23",
+   "hold": [
+    [
+     "TXN",
+     "Texas Instruments Inc",
+     7.07
+    ],
+    [
+     "ADI",
+     "Analog Devices Inc",
+     6.07
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     5.77
+    ],
+    [
+     "KLAC",
+     "KLA Corp",
+     5.15
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     4.78
+    ],
+    [
+     "AMAT",
+     "Applied Materials Inc",
+     4.47
+    ],
+    [
+     "INTC",
+     "Intel Corp",
+     4.37
+    ],
+    [
+     "LRCX",
+     "Lam Research Corp",
+     4.07
+    ],
+    [
+     "ENTG",
+     "Entegris Inc",
+     3.71
+    ],
+    [
+     "LSCC",
+     "Lattice Semiconductor Corp",
+     3.47
+    ]
+   ],
+   "div": {
+    "ttm": 0.024,
+    "maxp": 0.016,
+    "n": 3,
+    "ttm5": 0.0407,
+    "months": [
+     3,
+     6,
+     12
+    ],
+    "first": "2008-12-19"
+   },
+   "yld": 0.0002
+  },
+  "DTCR": {
+   "name": "Global X Data Center & Digital Infrastructure ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.5,
+   "aum": 1566370560,
+   "inc": "2020-10-27",
+   "hold": [
+    [
+     "AMT",
+     "American Tower Corp",
+     15.85
+    ],
+    [
+     "EQIX",
+     "Equinix Inc",
+     13.93
+    ],
+    [
+     "DLR",
+     "Digital Realty Trust Inc",
+     13.49
+    ],
+    [
+     "CCI",
+     "Crown Castle Inc",
+     11.63
+    ],
+    [
+     "SBAC",
+     "SBA Communications Corp Class A",
+     5.17
+    ],
+    [
+     "AJBU.SI",
+     "Keppel DC REIT",
+     4.82
+    ],
+    [
+     "NXT.AX",
+     "Nextdc Ltd",
+     3.63
+    ],
+    [
+     "APLD",
+     "Applied Digital Corp",
+     2.6
+    ],
+    [
+     "0788.HK",
+     "China Tower Corp Ltd Ordinary Shares - Class H",
+     2.59
+    ],
+    [
+     "HPE",
+     "Hewlett Packard Enterprise Co",
+     2.27
+    ]
+   ],
+   "div": {
+    "ttm": 0.247,
+    "maxp": 0.135,
+    "n": 2,
+    "ttm5": 0.114,
+    "months": [
+     6,
+     12
+    ],
+    "first": "2020-12-30"
+   },
+   "yld": 0.0106
+  },
+  "SRVR": {
+   "name": "Pacer Data & Infrastructure Real Estate ETF",
+   "issuer": "Pacer",
+   "exp": 0.49,
+   "aum": 261833840,
+   "inc": "2018-05-15",
+   "hold": [
+    [
+     "AMT",
+     "American Tower Corp",
+     17.72
+    ],
+    [
+     "EQIX",
+     "Equinix Inc",
+     16.14
+    ],
+    [
+     "DLR",
+     "Digital Realty Trust Inc",
+     14.8
+    ],
+    [
+     "SBAC",
+     "SBA Communications Corp Class A",
+     4.92
+    ],
+    [
+     "CCI",
+     "Crown Castle Inc",
+     4.89
+    ],
+    [
+     "CLNX.MC",
+     "Cellnex Telecom SA",
+     4.76
+    ],
+    [
+     "IRM",
+     "Iron Mountain Inc",
+     4.76
+    ],
+    [
+     "0788.HK",
+     "China Tower Corp Ltd Ordinary Shares - Class H",
+     2.53
+    ],
+    [
+     "NXT.AX",
+     "Nextdc Ltd",
+     2.39
+    ],
+    [
+     "IRDM",
+     "Iridium Communications Inc",
+     2.0
+    ]
+   ],
+   "div": {
+    "ttm": 1.379,
+    "maxp": 0.637,
+    "n": 4,
+    "ttm5": 0.542,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2018-06-26"
+   },
+   "yld": 0.0519
+  },
+  "IDGT": {
+   "name": "iShares U.S. Digital Infrastructure and Real Estate ETF",
+   "issuer": "iShares",
+   "exp": 0.37,
+   "aum": 237829392,
+   "inc": "2001-07-10",
+   "hold": [
+    [
+     "AMT",
+     "American Tower Corp",
+     10.71
+    ],
+    [
+     "EQIX",
+     "Equinix Inc",
+     9.71
+    ],
+    [
+     "SBAC",
+     "SBA Communications Corp Class A",
+     8.1
+    ],
+    [
+     "CCI",
+     "Crown Castle Inc",
+     7.16
+    ],
+    [
+     "FSLY",
+     "Fastly Inc Class A",
+     6.26
+    ],
+    [
+     "EXTR",
+     "Extreme Networks Inc",
+     6.23
+    ],
+    [
+     "ANET",
+     "Arista Networks Inc",
+     4.69
+    ],
+    [
+     "NTAP",
+     "NetApp Inc",
+     4.41
+    ],
+    [
+     "DLR",
+     "Digital Realty Trust Inc",
+     4.39
+    ],
+    [
+     "QCOM",
+     "Qualcomm Inc",
+     4.14
+    ]
+   ],
+   "div": {
+    "ttm": 0.92,
+    "maxp": 0.399,
+    "n": 4,
+    "ttm5": 0.189,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2005-12-23"
+   },
+   "yld": 0.0091
+  },
+  "AIPO": {
+   "name": "Defiance AI & Power Infrastructure ETF",
+   "issuer": "Defiance ETFs LLC",
+   "exp": 0.69,
+   "aum": 715853056,
+   "inc": "2025-07-24",
+   "hold": [
+    [
+     "PWR",
+     "Quanta Services Inc",
+     9.17
+    ],
+    [
+     "GEV",
+     "GE Vernova Inc",
+     7.88
+    ],
+    [
+     "ETN",
+     "Eaton Corp PLC",
+     7.69
+    ],
+    [
+     "VRT",
+     "Vertiv Holdings Co Class A",
+     5.85
+    ],
+    [
+     "ANT",
+     "Anthropic, PBC Ordinary Shares - Class A",
+     5.31
+    ],
+    [
+     "BE",
+     "Bloom Energy Corp Class A",
+     4.39
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     4.31
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     4.3
+    ],
+    [
+     "CEG",
+     "Constellation Energy Corp",
+     3.38
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     3.29
+    ]
+   ],
+   "div": {
+    "ttm": 0.003,
+    "maxp": 0.003,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2025-12-30"
+   },
+   "yld": 0.0001
+  },
+  "GRID": {
+   "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+   "issuer": "First Trust",
+   "exp": 0.56,
+   "aum": 10213790720,
+   "inc": "2009-11-16",
+   "hold": [
+    [
+     "PWR",
+     "Quanta Services Inc",
+     8.92
+    ],
+    [
+     "JCI",
+     "Johnson Controls International PLC Registered Shares",
+     8.89
+    ],
+    [
+     "ETN",
+     "Eaton Corp PLC",
+     7.47
+    ],
+    [
+     "ABBN.SW",
+     "ABB Ltd",
+     7.46
+    ],
+    [
+     "SU.PA",
+     "Schneider Electric SE",
+     6.51
+    ],
+    [
+     "NG.L",
+     "National Grid PLC",
+     4.68
+    ],
+    [
+     "EOAN.DE",
+     "E.ON SE",
+     4.53
+    ],
+    [
+     "PRY.MI",
+     "Prysmian SpA",
+     3.73
+    ],
+    [
+     "HUBB",
+     "Hubbell Inc",
+     2.71
+    ],
+    [
+     "TSLA",
+     "Tesla Inc",
+     2.55
+    ]
+   ],
+   "div": {
+    "ttm": 1.503,
+    "maxp": 0.756,
+    "n": 4,
+    "ttm5": 0.759,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2009-12-22"
+   },
+   "yld": 0.0099
+  },
+  "XLU": {
+   "name": "State Street Utilities Select Sector SPDR ETF",
+   "issuer": "State Street Investment Management",
+   "exp": 0.08,
+   "aum": 23268374528,
+   "inc": "1998-12-16",
+   "hold": [
+    [
+     "NEE",
+     "NextEra Energy Inc",
+     12.99
+    ],
+    [
+     "SO",
+     "Southern Co",
+     7.96
+    ],
+    [
+     "DUK",
+     "Duke Energy Corp",
+     7.48
+    ],
+    [
+     "CEG",
+     "Constellation Energy Corp",
+     5.79
+    ],
+    [
+     "AEP",
+     "American Electric Power Co Inc",
+     5.07
+    ],
+    [
+     "D",
+     "Dominion Energy Inc",
+     4.39
+    ],
+    [
+     "SRE",
+     "Sempra",
+     3.78
+    ],
+    [
+     "XEL",
+     "Xcel Energy Inc",
+     3.7
+    ],
+    [
+     "ETR",
+     "Entergy Corp",
+     3.69
+    ],
+    [
+     "EXC",
+     "Exelon Corp",
+     3.47
+    ]
+   ],
+   "div": {
+    "ttm": 1.211,
+    "maxp": 0.317,
+    "n": 4,
+    "ttm5": 0.988,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "1999-03-19"
+   },
+   "yld": 0.0278
+  },
+  "VPU": {
+   "name": "Vanguard Utilities Index Fund ETF Shares",
+   "issuer": "Vanguard",
+   "exp": 0.09,
+   "aum": 10057695232,
+   "inc": "2004-01-26",
+   "hold": [
+    [
+     "NEE",
+     "NextEra Energy Inc",
+     11.51
+    ],
+    [
+     "SO",
+     "Southern Co",
+     6.97
+    ],
+    [
+     "DUK",
+     "Duke Energy Corp",
+     6.55
+    ],
+    [
+     "CEG",
+     "Constellation Energy Corp",
+     5.41
+    ],
+    [
+     "AEP",
+     "American Electric Power Co Inc",
+     4.67
+    ],
+    [
+     "D",
+     "Dominion Energy Inc",
+     3.86
+    ],
+    [
+     "SRE",
+     "Sempra",
+     3.71
+    ],
+    [
+     "ETR",
+     "Entergy Corp",
+     3.39
+    ],
+    [
+     "XEL",
+     "Xcel Energy Inc",
+     3.29
+    ],
+    [
+     "EXC",
+     "Exelon Corp",
+     3.11
+    ]
+   ],
+   "div": {
+    "ttm": 5.199,
+    "maxp": 1.363,
+    "n": 4,
+    "ttm5": 5.554,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2004-12-22"
+   },
+   "yld": 0.0277
+  },
+  "PAVE": {
+   "name": "Global X U.S. Infrastructure Development ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.47,
+   "aum": 13139466240,
+   "inc": "2017-03-06",
+   "hold": [
+    [
+     "FAST",
+     "Fastenal Co",
+     3.8
+    ],
+    [
+     "EMR",
+     "Emerson Electric Co",
+     3.72
+    ],
+    [
+     "DE",
+     "Deere & Co",
+     3.58
+    ],
+    [
+     "NUE",
+     "Nucor Corp",
+     3.56
+    ],
+    [
+     "CRH",
+     "CRH PLC",
+     3.26
+    ],
+    [
+     "UNP",
+     "Union Pacific Corp",
+     3.26
+    ],
+    [
+     "CSX",
+     "CSX Corp",
+     3.22
+    ],
+    [
+     "URI",
+     "United Rentals Inc",
+     3.14
+    ],
+    [
+     "PH",
+     "Parker Hannifin Corp",
+     3.13
+    ],
+    [
+     "NSC",
+     "Norfolk Southern Corp",
+     3.11
+    ]
+   ],
+   "div": {
+    "ttm": 0.431,
+    "maxp": 0.328,
+    "n": 2,
+    "ttm5": 0.095,
+    "months": [
+     6,
+     12
+    ],
+    "first": "2017-12-28"
+   },
+   "yld": 0.0082
+  },
+  "POWR": {
+   "name": "iShares U.S. Power Infrastructure ETF",
+   "issuer": "iShares",
+   "exp": 0.39,
+   "aum": 414380448,
+   "inc": "2012-01-31",
+   "hold": [
+    [
+     "NEE",
+     "NextEra Energy Inc",
+     6.49
+    ],
+    [
+     "PWR",
+     "Quanta Services Inc",
+     6.01
+    ],
+    [
+     "GEV",
+     "GE Vernova Inc",
+     5.15
+    ],
+    [
+     "ETN",
+     "Eaton Corp PLC",
+     5.03
+    ],
+    [
+     "EQT",
+     "EQT Corp",
+     4.75
+    ],
+    [
+     "SO",
+     "Southern Co",
+     4.56
+    ],
+    [
+     "DUK",
+     "Duke Energy Corp",
+     4.28
+    ],
+    [
+     "HUBB",
+     "Hubbell Inc",
+     3.38
+    ],
+    [
+     "CEG",
+     "Constellation Energy Corp",
+     3.31
+    ],
+    [
+     "EXE",
+     "Expand Energy Corp Ordinary Shares - New",
+     2.93
+    ]
+   ],
+   "div": {
+    "ttm": 1.591,
+    "maxp": 1.354,
+    "n": 4,
+    "ttm5": 0.702,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2012-06-21"
+   },
+   "yld": 0.020599999
+  },
+  "URA": {
+   "name": "Global X Uranium ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.69,
+   "aum": 4174357248,
+   "inc": "2010-11-04",
+   "hold": [
+    [
+     "CCO.TO",
+     "Cameco Corp",
+     22.43
+    ],
+    [
+     "NXE.TO",
+     "NexGen Energy Ltd",
+     6.59
+    ],
+    [
+     "KAP",
+     "National Atomic Co Kazatomprom JSC GDR - Regulation S",
+     5.03
+    ],
+    [
+     "OKLO",
+     "Oklo Inc Class A Shares",
+     4.48
+    ],
+    [
+     "UEC",
+     "Uranium Energy Corp",
+     4.09
+    ],
+    [
+     "8001.T",
+     "ITOCHU Corp",
+     3.2
+    ],
+    [
+     "PDN.AX",
+     "Paladin Energy Ltd",
+     2.86
+    ],
+    [
+     "ARE.TO",
+     "Aecon Group Inc",
+     2.71
+    ],
+    [
+     "SSW.JO",
+     "Sibanye Stillwater Ltd Ordinary Shares",
+     2.68
+    ]
+   ],
+   "div": {
+    "ttm": 2.084,
+    "maxp": 2.084,
+    "n": 1,
+    "ttm5": 0.128,
+    "months": [
+     12
+    ],
+    "first": "2010-12-29"
+   },
+   "yld": 0.0698
+  },
+  "NLR": {
+   "name": "VanEck Uranium and Nuclear ETF",
+   "issuer": "VanEck",
+   "exp": 0.52,
+   "aum": 2536231168,
+   "inc": "2007-08-13",
+   "hold": [
+    [
+     "PEG",
+     "Public Service Enterprise Group Inc",
+     10.9
+    ],
+    [
+     "CEG",
+     "Constellation Energy Corp",
+     9.73
+    ],
+    [
+     "FORTUM.HE",
+     "Fortum Oyj",
+     8.13
+    ],
+    [
+     "CCO.TO",
+     "Cameco Corp",
+     7.65
+    ],
+    [
+     "1816.HK",
+     "CGN Power Co Ltd Class H",
+     7.16
+    ],
+    [
+     "BWXT",
+     "BWX Technologies Inc",
+     6.7
+    ],
+    [
+     "NXE.TO",
+     "NexGen Energy Ltd",
+     5.7
+    ],
+    [
+     "KAP",
+     "National Atomic Co Kazatomprom JSC GDR - Regulation S",
+     5.15
+    ],
+    [
+     "DML.TO",
+     "Denison Mines Corp",
+     3.88
+    ],
+    [
+     "OKLO",
+     "Oklo Inc Class A Shares",
+     3.68
+    ]
+   ],
+   "div": {
+    "ttm": 3.166,
+    "maxp": 3.166,
+    "n": 1,
+    "ttm5": 1.096,
+    "months": [
+     12
+    ],
+    "first": "2007-12-24"
+   },
+   "yld": 0.038599998
+  },
+  "URNM": {
+   "name": "Sprott Uranium Miners ETF",
+   "issuer": "Sprott",
+   "exp": 0.75,
+   "aum": 1543394944,
+   "inc": "2019-12-03",
+   "hold": [
+    [
+     "CCO.TO",
+     "Cameco Corp",
+     19.69
+    ],
+    [
+     "U-U.TO",
+     "Sprott Physical Uranium Trust",
+     18.58
+    ],
+    [
+     "NXE.TO",
+     "NexGen Energy Ltd",
+     13.49
+    ],
+    [
+     "1164.HK",
+     "CGN Mining Co Ltd",
+     5.2
+    ],
+    [
+     "KAP",
+     "National Atomic Co Kazatomprom JSC GDR - Regulation S",
+     5.12
+    ],
+    [
+     "YCA.L",
+     "Yellow Cake PLC Ordinary Shares",
+     5.0
+    ],
+    [
+     "DML.TO",
+     "Denison Mines Corp",
+     4.13
+    ],
+    [
+     "PDN.AX",
+     "Paladin Energy Ltd",
+     3.84
+    ],
+    [
+     "UEC",
+     "Uranium Energy Corp",
+     3.8
+    ],
+    [
+     "BMN.AX",
+     "Bannerman Energy Ltd",
+     3.28
+    ]
+   ],
+   "div": {
+    "ttm": 1.743,
+    "maxp": 1.743,
+    "n": 1,
+    "ttm5": 0.552,
+    "months": [
+     12
+    ],
+    "first": "2020-12-28"
+   },
+   "yld": 0.0464
+  },
+  "NUKZ": {
+   "name": "Range Nuclear Renaissance ETF",
+   "issuer": "Exchange Traded Concepts",
+   "exp": 0.85,
+   "aum": 543168640,
+   "inc": "2024-01-10",
+   "hold": [
+    [
+     "CCO.TO",
+     "Cameco Corp",
+     7.72
+    ],
+    [
+     "TLN",
+     "Talen Energy Corp Ordinary Shares New",
+     4.1
+    ],
+    [
+     "DUK",
+     "Duke Energy Corp",
+     3.76
+    ],
+    [
+     "SOLS",
+     "Solstice Advanced Materials Inc",
+     3.66
+    ],
+    [
+     "D",
+     "Dominion Energy Inc",
+     3.59
+    ],
+    [
+     "PCG",
+     "PG&E Corp",
+     3.5
+    ],
+    [
+     "ELE.MC",
+     "Endesa SA",
+     3.32
+    ],
+    [
+     "LMT",
+     "Lockheed Martin Corp",
+     3.21
+    ],
+    [
+     "RR.L",
+     "Rolls-Royce Holdings PLC",
+     3.17
+    ],
+    [
+     "EMR",
+     "Emerson Electric Co",
+     3.06
+    ]
+   ],
+   "div": {
+    "ttm": 0.578,
+    "maxp": 0.578,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2024-12-30"
+   },
+   "yld": 0.0107
+  },
+  "SKYY": {
+   "name": "First Trust Cloud Computing ETF",
+   "issuer": "First Trust",
+   "exp": 0.6,
+   "aum": 3177317632,
+   "inc": "2011-07-05",
+   "hold": [
+    [
+     "P",
+     "Everpure Inc Class A",
+     4.39
+    ],
+    [
+     "IBM",
+     "International Business Machines Corp",
+     4.03
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     3.83
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     3.69
+    ],
+    [
+     "NTSK",
+     "Netskope Inc Ordinary Shares - Class A",
+     3.59
+    ],
+    [
+     "ANET",
+     "Arista Networks Inc",
+     3.58
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     3.34
+    ],
+    [
+     "ORCL",
+     "Oracle Corp",
+     2.85
+    ],
+    [
+     "NET",
+     "Cloudflare Inc",
+     2.78
+    ],
+    [
+     "DOCN",
+     "DigitalOcean Holdings Inc",
+     2.67
+    ]
+   ],
+   "div": {
+    "ttm": 0.0,
+    "maxp": null,
+    "n": 0,
+    "ttm5": 0.18,
+    "months": [],
+    "first": "2011-12-21"
+   },
+   "yld": 0.0
+  },
+  "WCLD": {
+   "name": "WisdomTree Cloud Computing Fund",
+   "issuer": "WisdomTree",
+   "exp": 0.45,
+   "aum": 294058144,
+   "inc": "2019-09-06",
+   "hold": [
+    [
+     "NTSK",
+     "Netskope Inc Ordinary Shares - Class A",
+     3.0
+    ],
+    [
+     "OKTA",
+     "Okta Inc Class A",
+     2.43
+    ],
+    [
+     "BRZE",
+     "Braze Inc Class A",
+     2.28
+    ],
+    [
+     "ZS",
+     "Zscaler Inc",
+     2.18
+    ],
+    [
+     "TENB",
+     "Tenable Holdings Inc",
+     2.16
+    ],
+    [
+     "AVPT",
+     "AvePoint Inc Ordinary Shares - Class A",
+     2.01
+    ],
+    [
+     "KVYO",
+     "Klaviyo Inc Class A common stock",
+     1.99
+    ],
+    [
+     "BILL",
+     "BILL Holdings Inc Ordinary Shares",
+     1.97
+    ],
+    [
+     "SAIL",
+     "SailPoint Inc",
+     1.95
+    ],
+    [
+     "FROG",
+     "JFrog Ltd Ordinary Shares",
+     1.93
+    ]
+   ],
+   "div": null,
+   "yld": 0.0
+  },
+  "CLOU": {
+   "name": "Global X Cloud Computing ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.68,
+   "aum": 355500256,
+   "inc": "2019-04-12",
+   "hold": [
+    [
+     "NET",
+     "Cloudflare Inc",
+     5.23
+    ],
+    [
+     "ZS",
+     "Zscaler Inc",
+     4.93
+    ],
+    [
+     "AKAM",
+     "Akamai Technologies Inc",
+     4.66
+    ],
+    [
+     "DOCN",
+     "DigitalOcean Holdings Inc",
+     4.2
+    ],
+    [
+     "SNOW",
+     "Snowflake Inc Ordinary Shares",
+     4.17
+    ],
+    [
+     "QLYS",
+     "Qualys Inc",
+     4.07
+    ],
+    [
+     "ANT",
+     "Anthropic, PBC Ordinary Shares - Class A",
+     4.04
+    ],
+    [
+     "BOX",
+     "Box Inc Class A",
+     3.91
+    ],
+    [
+     "PCOR",
+     "Procore Technologies Inc",
+     3.85
+    ],
+    [
+     "ZM",
+     "Zoom Communications Inc",
+     3.82
+    ]
+   ],
+   "div": {
+    "ttm": 0.0,
+    "maxp": null,
+    "n": 0,
+    "ttm5": null,
+    "months": [],
+    "first": "2019-12-30"
+   },
+   "yld": 0.0
+  },
+  "COPX": {
+   "name": "Global X Copper Miners ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.65,
+   "aum": 4709425664,
+   "inc": "2010-04-19",
+   "hold": [
+    [
+     "BOL.ST",
+     "Boliden AB",
+     5.42
+    ],
+    [
+     "BHP.AX",
+     "BHP Group Ltd",
+     5.39
+    ],
+    [
+     "TECK-B.TO",
+     "Teck Resources Ltd Class B (Sub Voting)",
+     5.2
+    ],
+    [
+     "AAL.L",
+     "Anglo American PLC",
+     4.99
+    ],
+    [
+     "HBM.TO",
+     "Hudbay Minerals Inc",
+     4.92
+    ],
+    [
+     "ANTO.L",
+     "Antofagasta PLC",
+     4.89
+    ],
+    [
+     "02899",
+     "Zijin Mining Group Co Ltd Class H",
+     4.85
+    ],
+    [
+     "GLEN.L",
+     "Glencore PLC",
+     4.79
+    ],
+    [
+     "FM.TO",
+     "First Quantum Minerals Ltd",
+     4.55
+    ],
+    [
+     "5713.T",
+     "Sumitomo Metal Mining Co Ltd",
+     4.51
+    ]
+   ],
+   "div": {
+    "ttm": 1.93,
+    "maxp": 1.672,
+    "n": 2,
+    "ttm5": 0.484,
+    "months": [
+     6,
+     12
+    ],
+    "first": "2010-12-29"
+   },
+   "yld": 0.0309
+  },
+  "IVEP": {
+   "name": "Dan IVES Wedbush AI Power & Infrastructure ETF",
+   "issuer": "Wedbush Funds",
+   "exp": 0.75,
+   "aum": 12975572,
+   "inc": "2026-04-07",
+   "hold": [
+    [
+     "NEE",
+     "NextEra Energy Inc",
+     4.43
+    ],
+    [
+     "SO",
+     "Southern Co",
+     4.31
+    ],
+    [
+     "SMERY",
+     "Siemens Energy AG ADR - Sponsored",
+     4.12
+    ],
+    [
+     "SBGSY",
+     "Schneider Electric SE ADR",
+     4.08
+    ],
+    [
+     "EQIX",
+     "Equinix Inc",
+     4.08
+    ],
+    [
+     "CAT",
+     "Caterpillar Inc",
+     4.03
+    ],
+    [
+     "MPWR",
+     "Monolithic Power Systems Inc",
+     3.98
+    ],
+    [
+     "PWR",
+     "Quanta Services Inc",
+     3.96
+    ],
+    [
+     "GEV",
+     "GE Vernova Inc",
+     3.96
+    ],
+    [
+     "ETN",
+     "Eaton Corp PLC",
+     3.89
+    ]
+   ],
+   "div": null,
+   "yld": null
+  },
+  "RACK": {
+   "name": "Vaneck Data Center Supply Chain ETF",
+   "issuer": "VanEck",
+   "exp": 0.5,
+   "aum": 47216360,
+   "inc": "2026-06-01",
+   "hold": [
+    [
+     "APH",
+     "Amphenol Corp Class A",
+     5.58
+    ],
+    [
+     "PEG",
+     "Public Service Enterprise Group Inc",
+     5.54
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     5.11
+    ],
+    [
+     "CEG",
+     "Constellation Energy Corp",
+     4.9
+    ],
+    [
+     "ETN",
+     "Eaton Corp PLC",
+     4.74
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     4.06
+    ],
+    [
+     "CCO.TO",
+     "Cameco Corp",
+     3.85
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.8
+    ],
+    [
+     "PWR",
+     "Quanta Services Inc",
+     3.66
+    ],
+    [
+     "SKHY",
+     "SK hynix Inc ADR",
+     3.63
+    ]
+   ],
+   "div": null,
+   "yld": null
+  },
+  "WTAI": {
+   "name": "WisdomTree Artificial Intelligence and Innovation Fund",
+   "issuer": "WisdomTree",
+   "exp": 0.45,
+   "aum": 552188160,
+   "inc": "2021-12-07",
+   "hold": [
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     5.7
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     5.22
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     5.18
+    ],
+    [
+     "TSM",
+     "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     5.08
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     4.29
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     4.24
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     3.91
+    ],
+    [
+     "005930.KQ",
+     "Samsung Electronics Co Ltd",
+     3.58
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.48
+    ],
+    [
+     "ORCL",
+     "Oracle Corp",
+     3.36
+    ]
+   ],
+   "div": {
+    "ttm": 0.526,
+    "maxp": 0.526,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2022-12-23"
+   },
+   "yld": 0.0164
+  },
+  "ROBT": {
+   "name": "First Trust Nasdaq Artificial Intelligence and Robotics ETF",
+   "issuer": "First Trust",
+   "exp": 0.65,
+   "aum": 673135168,
+   "inc": "2018-02-21",
+   "hold": [
+    [
+     "277810.KQ",
+     "Rainbow Robotics Ordinary Shares",
+     2.28
+    ],
+    [
+     "APPN",
+     "Appian Corp Class A",
+     2.27
+    ],
+    [
+     "OCDO.L",
+     "Ocado Group PLC",
+     2.14
+    ],
+    [
+     "S",
+     "SentinelOne Inc Class A",
+     2.08
+    ],
+    [
+     "ISRG",
+     "Intuitive Surgical Inc",
+     2.02
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     1.96
+    ],
+    [
+     "NET",
+     "Cloudflare Inc",
+     1.93
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     1.87
+    ],
+    [
+     "IBM",
+     "International Business Machines Corp",
+     1.86
+    ],
+    [
+     "HEXA-B.ST",
+     "Hexagon AB Class B",
+     1.79
+    ]
+   ],
+   "div": {
+    "ttm": 0.031,
+    "maxp": 0.022,
+    "n": 2,
+    "ttm5": 0.084,
+    "months": [
+     6,
+     12
+    ],
+    "first": "2018-03-22"
+   },
+   "yld": 0.0002
+  },
+  "AIS": {
+   "name": "VistaShares Artificial Intelligence Supercycle ETF",
+   "issuer": "VistaShares Advisors LLC",
+   "exp": 0.75,
+   "aum": 676358016,
+   "inc": "2024-12-02",
+   "hold": [
+    [
+     "000660.KQ",
+     "SK hynix Inc",
+     8.09
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     6.91
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     5.96
+    ],
+    [
+     "TSM",
+     "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     4.3
+    ],
+    [
+     "SMTC",
+     "Semtech Corp",
+     3.67
+    ],
+    [
+     "VRT",
+     "Vertiv Holdings Co Class A",
+     3.42
+    ],
+    [
+     "MRVL",
+     "Marvell Technology Inc",
+     3.36
+    ],
+    [
+     "GEV",
+     "GE Vernova Inc",
+     3.03
+    ],
+    [
+     "601138.SS",
+     "Foxconn Industrial Internet Co Ltd Class A",
+     2.76
+    ],
+    [
+     "INTC",
+     "Intel Corp",
+     2.57
+    ]
+   ],
+   "div": null,
+   "yld": 0.0
+  },
+  "XSD": {
+   "name": "State Street SPDR S&P Semiconductor ETF",
+   "issuer": "State Street Investment Management",
+   "exp": 0.35,
+   "aum": 2294216192,
+   "inc": "2006-01-31",
+   "hold": [
+    [
+     "SYNA",
+     "Synaptics Inc",
+     3.79
+    ],
+    [
+     "NXPI",
+     "NXP Semiconductors NV",
+     3.53
+    ],
+    [
+     "SWKS",
+     "Skyworks Solutions Inc",
+     3.4
+    ],
+    [
+     "MPWR",
+     "Monolithic Power Systems Inc",
+     3.35
+    ],
+    [
+     "TXN",
+     "Texas Instruments Inc",
+     3.33
+    ],
+    [
+     "CRUS",
+     "Cirrus Logic Inc",
+     3.22
+    ],
+    [
+     "OLED",
+     "Universal Display Corp",
+     3.14
+    ],
+    [
+     "SLAB",
+     "Silicon Laboratories Inc",
+     3.09
+    ],
+    [
+     "PI",
+     "Impinj Inc",
+     3.09
+    ],
+    [
+     "LSCC",
+     "Lattice Semiconductor Corp",
+     3.03
+    ]
+   ],
+   "div": {
+    "ttm": 0.803,
+    "maxp": 0.233,
+    "n": 4,
+    "ttm5": 0.234,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2006-06-16"
+   },
+   "yld": 0.002
+  },
+  "FTXL": {
+   "name": "First Trust Nasdaq Semiconductor ETF",
+   "issuer": "First Trust",
+   "exp": 0.6,
+   "aum": 926872576,
+   "inc": "2016-09-20",
+   "hold": [
+    [
+     "QCOM",
+     "Qualcomm Inc",
+     9.35
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     8.18
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     6.72
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     6.45
+    ],
+    [
+     "INTC",
+     "Intel Corp",
+     6.17
+    ],
+    [
+     "NXPI",
+     "NXP Semiconductors NV",
+     5.36
+    ],
+    [
+     "TXN",
+     "Texas Instruments Inc",
+     5.09
+    ],
+    [
+     "ADI",
+     "Analog Devices Inc",
+     4.52
+    ],
+    [
+     "ON",
+     "ON Semiconductor Corp",
+     4.3
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     4.24
+    ]
+   ],
+   "div": {
+    "ttm": 0.049,
+    "maxp": 0.036,
+    "n": 2,
+    "ttm5": 0.175,
+    "months": [
+     3,
+     6
+    ],
+    "first": "2016-12-21"
+   },
+   "yld": 0.00090000004
+  },
+  "IFRA": {
+   "name": "iShares U.S. Infrastructure ETF",
+   "issuer": "iShares",
+   "exp": 0.3,
+   "aum": 4008985856,
+   "inc": "2018-04-03",
+   "hold": [
+    [
+     "UNP",
+     "Union Pacific Corp",
+     4.25
+    ],
+    [
+     "NEE",
+     "NextEra Energy Inc",
+     4.2
+    ],
+    [
+     "CSX",
+     "CSX Corp",
+     3.76
+    ],
+    [
+     "PWR",
+     "Quanta Services Inc",
+     3.51
+    ],
+    [
+     "SO",
+     "Southern Co",
+     3.17
+    ],
+    [
+     "DUK",
+     "Duke Energy Corp",
+     2.98
+    ],
+    [
+     "NSC",
+     "Norfolk Southern Corp",
+     2.91
+    ],
+    [
+     "CAT",
+     "Caterpillar Inc",
+     2.9
+    ],
+    [
+     "URI",
+     "United Rentals Inc",
+     2.65
+    ],
+    [
+     "CRH",
+     "CRH PLC",
+     2.54
+    ]
+   ],
+   "div": {
+    "ttm": 1.017,
+    "maxp": 0.3,
+    "n": 4,
+    "ttm5": 0.688,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2018-06-26"
+   },
+   "yld": 0.0177
+  },
+  "POW": {
+   "name": "VistaShares Electrification Supercycle ETF",
+   "issuer": "VistaShares Advisors LLC",
+   "exp": 0.75,
+   "aum": 57225396,
+   "inc": "2025-10-27",
+   "hold": [
+    [
+     "PWR",
+     "Quanta Services Inc",
+     5.88
+    ],
+    [
+     "ETN",
+     "Eaton Corp PLC",
+     4.54
+    ],
+    [
+     "2308.TW",
+     "Delta Electronics Inc",
+     4.21
+    ],
+    [
+     "PRY.MI",
+     "Prysmian SpA",
+     4.18
+    ],
+    [
+     "POWL",
+     "Powell Industries Inc",
+     3.86
+    ],
+    [
+     "BELFB",
+     "Bel Fuse Inc Class B",
+     3.8
+    ],
+    [
+     "NVT",
+     "nVent Electric PLC",
+     3.58
+    ],
+    [
+     "AEP",
+     "American Electric Power Co Inc",
+     3.48
+    ],
+    [
+     "HUBB",
+     "Hubbell Inc",
+     3.45
+    ],
+    [
+     "GEV",
+     "GE Vernova Inc",
+     3.35
+    ]
+   ],
+   "div": {
+    "ttm": 0.038,
+    "maxp": 0.038,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     12
+    ],
+    "first": "2025-12-29"
+   },
+   "yld": 0.0018000001
+  },
+  "QQQM": {
+   "name": "Invesco NASDAQ 100 ETF",
+   "issuer": "Invesco",
+   "exp": 0.15,
+   "aum": 107937783808,
+   "inc": "2020-10-13",
+   "hold": [
+    [
+     "AAPL",
+     "Apple Inc",
+     8.81
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     6.27
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     6.17
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     4.76
+    ],
+    [
+     "TSLA",
+     "Tesla Inc",
+     3.7
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.67
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     3.29
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     3.21
+    ],
+    [
+     "WMT",
+     "Walmart Inc",
+     2.98
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     2.95
+    ]
+   ],
+   "div": {
+    "ttm": 1.316,
+    "maxp": 0.352,
+    "n": 4,
+    "ttm5": 0.711,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2020-12-21"
+   },
+   "yld": 0.0049
+  },
+  "FTEC": {
+   "name": "Fidelity MSCI Information Technology Index ETF",
+   "issuer": "Fidelity Investments",
+   "exp": 0.084,
+   "aum": 19103225856,
+   "inc": "2013-10-21",
+   "hold": [
+    [
+     "AAPL",
+     "Apple Inc",
+     19.94
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     12.57
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     12.5
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     4.16
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     3.44
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     3.07
+    ],
+    [
+     "CSCO",
+     "Cisco Systems Inc",
+     1.74
+    ],
+    [
+     "PLTR",
+     "Palantir Technologies Inc Ordinary Shares - Class A",
+     1.66
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     1.5
+    ],
+    [
+     "INTC",
+     "Intel Corp",
+     1.23
+    ]
+   ],
+   "div": {
+    "ttm": 1.109,
+    "maxp": 0.332,
+    "n": 4,
+    "ttm5": 0.792,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2013-12-20"
+   },
+   "yld": 0.0044
+  },
+  "IYW": {
+   "name": "iShares U.S. Technology ETF",
+   "issuer": "iShares",
+   "exp": 0.37,
+   "aum": 21985294336,
+   "inc": "2000-05-15",
+   "hold": [
+    [
+     "AAPL",
+     "Apple Inc",
+     20.03
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     14.16
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     13.56
+    ],
+    [
+     "META",
+     "Meta Platforms Inc Class A",
+     3.58
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     3.35
+    ],
+    [
+     "AMD",
+     "Advanced Micro Devices Inc",
+     2.69
+    ],
+    [
+     "GOOGL",
+     "Alphabet Inc Class A",
+     2.38
+    ],
+    [
+     "MU",
+     "Micron Technology Inc",
+     2.22
+    ],
+    [
+     "PLTR",
+     "Palantir Technologies Inc Ordinary Shares - Class A",
+     2.21
+    ],
+    [
+     "GOOG",
+     "Alphabet Inc Class C",
+     1.93
+    ]
+   ],
+   "div": {
+    "ttm": 0.246,
+    "maxp": 0.072,
+    "n": 4,
+    "ttm5": 0.359,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2004-12-23"
+   },
+   "yld": 0.0011
+  },
+  "IGV": {
+   "name": "iShares Expanded Tech-Software Sector ETF",
+   "issuer": "iShares",
+   "exp": 0.38,
+   "aum": 11991692288,
+   "inc": "2001-07-10",
+   "hold": [
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     10.48
+    ],
+    [
+     "PLTR",
+     "Palantir Technologies Inc Ordinary Shares - Class A",
+     8.63
+    ],
+    [
+     "MSFT",
+     "Microsoft Corp",
+     8.61
+    ],
+    [
+     "CRWD",
+     "CrowdStrike Holdings Inc Class A",
+     8.4
+    ],
+    [
+     "ORCL",
+     "Oracle Corp",
+     6.75
+    ],
+    [
+     "APP",
+     "AppLovin Corp Ordinary Shares - Class A",
+     4.09
+    ],
+    [
+     "CRM",
+     "Salesforce Inc",
+     3.65
+    ],
+    [
+     "ADBE",
+     "Adobe Inc",
+     3.32
+    ],
+    [
+     "FTNT",
+     "Fortinet Inc",
+     3.29
+    ],
+    [
+     "NOW",
+     "ServiceNow Inc",
+     3.18
+    ]
+   ],
+   "div": {
+    "ttm": 0.017,
+    "maxp": 0.017,
+    "n": 1,
+    "ttm5": null,
+    "months": [
+     6
+    ],
+    "first": "2004-12-27"
+   },
+   "yld": 0.0002
+  },
+  "CIBR": {
+   "name": "First Trust NASDAQ Cybersecurity ETF",
+   "issuer": "First Trust",
+   "exp": 0.58,
+   "aum": 18459965440,
+   "inc": "2015-07-06",
+   "hold": [
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     8.35
+    ],
+    [
+     "CRWD",
+     "CrowdStrike Holdings Inc Class A",
+     8.05
+    ],
+    [
+     "CSCO",
+     "Cisco Systems Inc",
+     7.02
+    ],
+    [
+     "AVGO",
+     "Broadcom Inc",
+     6.92
+    ],
+    [
+     "FTNT",
+     "Fortinet Inc",
+     6.68
+    ],
+    [
+     "ZS",
+     "Zscaler Inc",
+     4.78
+    ],
+    [
+     "OKTA",
+     "Okta Inc Class A",
+     4.65
+    ],
+    [
+     "NET",
+     "Cloudflare Inc",
+     4.3
+    ],
+    [
+     "RBRK",
+     "Rubrik Inc Class A Shares",
+     2.79
+    ],
+    [
+     "FFIV",
+     "F5 Inc",
+     2.71
+    ]
+   ],
+   "div": {
+    "ttm": 0.247,
+    "maxp": 0.11,
+    "n": 4,
+    "ttm5": 0.06,
+    "months": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "first": "2015-12-23"
+   },
+   "yld": 0.0039
+  },
+  "HACK": {
+   "name": "Amplify Cybersecurity ETF",
+   "issuer": "Amplify ETFs",
+   "exp": 0.6,
+   "aum": 3789342208,
+   "inc": "2014-11-11",
+   "hold": [
+    [
+     "AVGO",
+     "Broadcom Inc",
+     5.79
+    ],
+    [
+     "NTSK",
+     "Netskope Inc Ordinary Shares - Class A",
+     5.72
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     5.64
+    ],
+    [
+     "ZS",
+     "Zscaler Inc",
+     5.35
+    ],
+    [
+     "CRWD",
+     "CrowdStrike Holdings Inc Class A",
+     5.25
+    ],
+    [
+     "NET",
+     "Cloudflare Inc",
+     5.02
+    ],
+    [
+     "CSCO",
+     "Cisco Systems Inc",
+     4.94
+    ],
+    [
+     "OKTA",
+     "Okta Inc Class A",
+     4.88
+    ],
+    [
+     "RBRK",
+     "Rubrik Inc Class A Shares",
+     4.66
+    ],
+    [
+     "NOC",
+     "Northrop Grumman Corp",
+     4.64
+    ]
+   ],
+   "div": {
+    "ttm": 0.06,
+    "maxp": 0.06,
+    "n": 1,
+    "ttm5": 0.14,
+    "months": [
+     12
+    ],
+    "first": "2016-06-20"
+   },
+   "yld": 0.0005
+  },
+  "BUG": {
+   "name": "Global X Cybersecurity ETF",
+   "issuer": "Global X Funds",
+   "exp": 0.5,
+   "aum": 2744839424,
+   "inc": "2019-10-25",
+   "hold": [
+    [
+     "NET",
+     "Cloudflare Inc",
+     6.92
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     6.54
+    ],
+    [
+     "ZS",
+     "Zscaler Inc",
+     6.51
+    ],
+    [
+     "OKTA",
+     "Okta Inc Class A",
+     6.44
+    ],
+    [
+     "FTNT",
+     "Fortinet Inc",
+     6.01
+    ],
+    [
+     "CRWD",
+     "CrowdStrike Holdings Inc Class A",
+     5.52
+    ],
+    [
+     "SAIL",
+     "SailPoint Inc",
+     4.97
+    ],
+    [
+     "NTSK",
+     "Netskope Inc Ordinary Shares - Class A",
+     4.78
+    ],
+    [
+     "AKAM",
+     "Akamai Technologies Inc",
+     4.62
+    ],
+    [
+     "S",
+     "SentinelOne Inc Class A",
+     4.62
+    ]
+   ],
+   "div": {
+    "ttm": 0.012,
+    "maxp": 0.012,
+    "n": 1,
+    "ttm5": 0.024,
+    "months": [
+     12
+    ],
+    "first": "2019-12-30"
+   },
+   "yld": 0.0002
+  },
+  "IHAK": {
+   "name": "iShares Cybersecurity and Tech ETF",
+   "issuer": "iShares",
+   "exp": 0.47,
+   "aum": 1285110656,
+   "inc": "2019-06-11",
+   "hold": [
+    [
+     "NTSK",
+     "Netskope Inc Ordinary Shares - Class A",
+     7.98
+    ],
+    [
+     "QLYS",
+     "Qualys Inc",
+     5.82
+    ],
+    [
+     "ZS",
+     "Zscaler Inc",
+     5.68
+    ],
+    [
+     "OKTA",
+     "Okta Inc Class A",
+     5.42
+    ],
+    [
+     "TENB",
+     "Tenable Holdings Inc",
+     5.07
+    ],
+    [
+     "S",
+     "SentinelOne Inc Class A",
+     4.92
+    ],
+    [
+     "VRNS",
+     "Varonis Systems Inc",
+     4.71
+    ],
+    [
+     "PANW",
+     "Palo Alto Networks Inc",
+     4.18
+    ],
+    [
+     "SAIC",
+     "Science Applications International Corp",
+     4.1
+    ],
+    [
+     "CRWD",
+     "CrowdStrike Holdings Inc Class A",
+     4.02
+    ]
+   ],
+   "div": {
+    "ttm": 0.044,
+    "maxp": 0.037,
+    "n": 2,
+    "ttm5": 0.233,
+    "months": [
+     6,
+     12
+    ],
+    "first": "2019-09-24"
+   },
+   "yld": 0.00059999997
+  },
+  "ARKQ": {
+   "name": "ARK Autonomous Technology & Robotics ETF",
+   "issuer": "ARK ETF Trust",
+   "exp": 0.75,
+   "aum": 1579048192,
+   "inc": "2014-09-30",
+   "hold": [
+    [
+     "TSLA",
+     "Tesla Inc",
+     14.44
+    ],
+    [
+     "SPCX",
+     "Space Exploration Technologies Corp Class A",
+     10.25
+    ],
+    [
+     "KTOS",
+     "Kratos Defense & Security Solutions Inc",
+     4.78
+    ],
+    [
+     "NVDA",
+     "NVIDIA Corp",
+     4.65
+    ],
+    [
+     "RKLB",
+     "Rocket Lab Corp",
+     4.43
+    ],
+    [
+     "GOOG",
+     "Alphabet Inc Class C",
+     4.2
+    ],
+    [
+     "AMZN",
+     "Amazon.com Inc",
+     3.92
+    ],
+    [
+     "PLTR",
+     "Palantir Technologies Inc Ordinary Shares - Class A",
+     3.8
+    ],
+    [
+     "LHX",
+     "L3Harris Technologies Inc",
+     3.58
+    ],
+    [
+     "TER",
+     "Teradyne Inc",
+     3.42
+    ]
+   ],
+   "div": {
+    "ttm": 0.306,
+    "maxp": 0.306,
+    "n": 1,
+    "ttm5": 0.656,
+    "months": [
+     12
+    ],
+    "first": "2015-12-24"
+   },
+   "yld": 0.003
+  }
+ }
+}

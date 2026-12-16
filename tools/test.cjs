@@ -23,6 +23,27 @@ ok('기록 3년 미만은 지난 성적 40점 + 안내', () => {
   const r = S.rank(D.etfs, T).find((x) => x.years != null && x.years < 3);
   assert(r && r.parts.perf === 40 && r.notes.some((m) => m.includes('기록')));
 });
+ok('76개·배당·상위 10종목 자료가 다 있음', () => {
+  assert(D.etfs.length >= 76);
+  for (const e of D.etfs) { assert(e.div && e.div.y != null, 'div ' + e.t); assert(e.hold.length >= 5, 'hold ' + e.t); assert(e.m.length >= 2, 'm ' + e.t); }
+  for (const t of ['USD', 'SOXL', 'SOXS', 'VPN']) assert(!D.etfs.some((e) => e.t === t), t + ' 빠져야 함');
+});
+ok('겹침: SMH·SOXX는 많이, QQQ·XLU는 거의 없음', () => {
+  const g = (t) => D.etfs.find((e) => e.t === t);
+  assert(S.overlap(g('SMH'), g('SOXX')).n >= 5);
+  assert(S.overlap(g('QQQ'), g('XLU')).n <= 1);
+});
+ok('분할매수: 오르기만 하면 한 번에 산 쪽이 더 큼, 같은 값이면 둘 다 0', () => {
+  const up = Array.from({ length: 25 }, (_, i) => 100 * Math.pow(1.01, i));
+  const d = S.dca(up); assert(d.lump > d.dca && d.dca > 0);
+  const flat = S.dca(Array(25).fill(100)); assert(Math.abs(flat.dca) < 1e-9 && Math.abs(flat.lump) < 1e-9);
+});
+ok('바구니: 같은 ETF 둘을 섞으면 그 ETF와 같은 결과', () => {
+  const e = D.etfs.find((x) => x.t === 'QQQ');
+  const b = S.basketSeries([{ e, w: 50 }, { e, w: 50 }]);
+  const a = S.seriesStats(b.m), c = S.seriesStats(e.m);
+  assert(Math.abs(a.total - c.total) < 1e-9);
+});
 (async () => {
   const { metrics } = await import('file://' + path.join(__dirname, 'build-data.mjs').replace(/\\/g, '/'));
   const day = 86400, t0 = 1_600_000_000;
