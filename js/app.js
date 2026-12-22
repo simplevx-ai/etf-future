@@ -1,6 +1,6 @@
 // ETF 장투 프로젝트 — 화면. 자료는 data/etfs.json(가격·보수·크기·배당·상위 10종목)과 data/themes.json(분야 점수·이유·위험).
 (function () {
-  const VERSION = '0.2.1';
+  const VERSION = '0.2.2';
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const pc = (v, d = 1) => (v == null ? '자료 없음' : `${v > 0 ? '▲' : v < 0 ? '▼' : ''}${(Math.abs(v) * 100).toFixed(d)}%`);
