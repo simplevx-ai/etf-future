@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "src": "Yahoo Finance (yfinance)",
  "etfs": {
   "QQQ": {
@@ -3102,52 +3102,52 @@
     [
      "AAPL",
      "Apple Inc",
-     20.03
+     19.53
     ],
     [
      "MSFT",
      "Microsoft Corp",
-     14.16
+     13.82
     ],
     [
      "NVDA",
      "NVIDIA Corp",
-     13.56
+     13.58
     ],
     [
      "META",
      "Meta Platforms Inc Class A",
-     3.58
+     3.57
     ],
     [
      "AVGO",
      "Broadcom Inc",
-     3.35
+     3.44
     ],
     [
      "AMD",
      "Advanced Micro Devices Inc",
-     2.69
+     2.68
     ],
     [
      "GOOGL",
      "Alphabet Inc Class A",
-     2.38
+     2.53
     ],
     [
      "MU",
      "Micron Technology Inc",
-     2.22
+     2.34
     ],
     [
      "PLTR",
      "Palantir Technologies Inc Ordinary Shares - Class A",
-     2.21
+     2.13
     ],
     [
      "GOOG",
      "Alphabet Inc Class C",
-     1.93
+     2.04
     ]
    ],
    "div": {
