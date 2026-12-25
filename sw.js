@@ -1,6 +1,6 @@
 // 앱 화면 파일을 저장해 빨리 열리게 한다. 자료(data/)는 늘 새로 받아 보고, 안 되면 저장본을 쓴다.
-const CACHE = 'etf-future-v0.2.2';
-const FILES = ['./', 'index.html', 'css/app.css', 'js/score.js', 'js/app.js', 'updater.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'data/etfs.json', 'data/themes.json'];
+const CACHE = 'etf-future-v0.2.3';
+const FILES = ['./', 'gate.js', 'index.html', 'css/app.css', 'js/score.js', 'js/app.js', 'updater.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'data/etfs.json', 'data/themes.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(FILES.map((f) => c.add(f).catch(() => {})))).then(() => self.skipWaiting()));
