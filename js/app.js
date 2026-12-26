@@ -1,6 +1,6 @@
 // ETF 장투 프로젝트 — 화면. 자료는 data/etfs.json(가격·보수·크기·배당·상위 10종목)과 data/themes.json(분야 점수·이유·위험).
 (function () {
-  const VERSION = '0.2.3';
+  const VERSION = '0.2.4';
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const pc = (v, d = 1) => (v == null ? '자료 없음' : `${v > 0 ? '▲' : v < 0 ? '▼' : ''}${(Math.abs(v) * 100).toFixed(d)}%`);
@@ -10,7 +10,7 @@
   const fee = (f) => (f == null ? '자료 없음' : (f < 0.1 ? f.toFixed(4).replace(/0+$/, '') : f.toFixed(2)) + '%');
   const dy = (e) => (e.div == null || e.div.y == null ? '자료 없음' : e.div.y < 0.05 ? '거의 없음' : e.div.y.toFixed(1) + '%');
   const stars = (n) => '<span class="stars">' + '★'.repeat(n) + `<span class="off">${'★'.repeat(5 - n)}</span></span>`;
-  const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem('etf10.' + k)) ?? d; } catch (e) { return d; } }, set: (k, v) => localStorage.setItem('etf10.' + k, JSON.stringify(v)) };
+  const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem('etf10.' + k)) ?? d; } catch (e) { return d; } }, set: (k, v) => { try { localStorage.setItem('etf10.' + k, JSON.stringify(v)); } catch (e) { /* 저장 못 해도 화면은 그대로 */ } } };
 
   // 붙여넣은 분석에서 고른 것(공부용 예시) — 추천이 아님
   const PASTE_BASKET = [['SMH', 20], ['RACK', 20], ['GRID', 15], ['DTCR', 15], ['AIS', 10], ['QQQM', 10], ['NLR', 10]];
@@ -25,7 +25,8 @@
   const groupOf = (themeId) => (T.themes.find((t) => t.id === themeId) || {}).group;
 
   async function load() {
-    const [a, b] = await Promise.all([fetch('data/etfs.json').then((r) => r.json()), fetch('data/themes.json').then((r) => r.json())]);
+    const get = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error('응답 ' + r.status); return r.json(); };
+    const [a, b] = await Promise.all([get('data/etfs.json'), get('data/themes.json')]);
     D = a; T = b; G = b.groups || [];
   }
 
@@ -220,7 +221,7 @@
       <div class="card"><h2>핵심 회사에 실제로 들어가는 비중</h2>${lookh}</div>`;
     $('#bkLong').onchange = (e) => { st.bkLong = e.target.checked; drawBasket(); };
   }
-  function setBasket(list) { st.bk = list.map(([t, w]) => ({ t, w })); store.set('basket', st.bk); drawBasket(); }
+  function setBasket(list) { st.bk = list.map(([t, w]) => ({ t, w })); store.set('basket', st.bk); if (D) drawBasket(); }
 
   function drawMine() {
     $('#sliders').innerHTML = Score.PARTS.map(([k, n]) => `<div class="slider"><label>${n} <span id="v-${k}">${st.mine[k]}</span></label><input type="range" min="0" max="50" step="5" value="${st.mine[k]}" data-k="${k}"></div>`).join('');
@@ -299,6 +300,7 @@
   function showTab(k) {
     document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('on', b.dataset.tab === k));
     ['rank', 'map', 'bk', 'mine', 'info'].forEach((x) => ($('#tab-' + x).hidden = x !== k));
+    if (!D) return; // 자료를 다 받으면 고른 탭을 그림
     ({ rank: drawRank, map: drawMap, bk: drawBasket, mine: drawMine, info: drawInfo })[k]();
     window.scrollTo(0, 0);
   }
@@ -306,15 +308,21 @@
   document.querySelector('.tabs').onclick = (e) => { const b = e.target.closest('.tab'); if (b) showTab(b.dataset.tab); };
   $('#list').onclick = (e) => { const b = e.target.closest('.etf'); if (b) detail(b.dataset.t); };
   $('#sheet').onclick = (e) => { if (e.target.id === 'sheet') $('#sheet').hidden = true; };
-  $('#q').oninput = (e) => { st.q = e.target.value; drawRank(); };
+  $('#q').oninput = (e) => { st.q = e.target.value; if (D) drawRank(); };
   $('#bkPaste').onclick = () => setBasket(PASTE_BASKET);
   $('#bkFirst').onclick = () => setBasket(PASTE_FIRST6);
   $('#bkClear').onclick = () => setBasket([]);
-  $('#bkAdd').onclick = () => { const v = $('#bkIn').value.trim().toUpperCase(); const e = D.etfs.find((x) => x.t.toUpperCase() === v || x.n.toUpperCase() === v); if (!e) { $('#bkIn').value = ''; $('#bkIn').placeholder = '목록에 없는 코드입니다'; return; } if (!st.bk.some((x) => x.t === e.t)) st.bk.push({ t: e.t, w: 10 }); store.set('basket', st.bk); $('#bkIn').value = ''; drawBasket(); };
+  $('#bkAdd').onclick = () => { if (!D) return; const v = $('#bkIn').value.trim().toUpperCase(); const e = D.etfs.find((x) => x.t.toUpperCase() === v || x.n.toUpperCase() === v); if (!e) { $('#bkIn').value = ''; $('#bkIn').placeholder = '목록에 없는 코드입니다'; return; } if (!st.bk.some((x) => x.t === e.t)) st.bk.push({ t: e.t, w: 10 }); store.set('basket', st.bk); $('#bkIn').value = ''; drawBasket(); };
   $('#bkRows').oninput = (e) => { const i = e.target.dataset.i; if (i == null) return; st.bk[i].w = Math.max(0, +e.target.value || 0); store.set('basket', st.bk); clearTimeout(drawBasket.t); drawBasket.t = setTimeout(() => drawBasket(true), 300); };
   $('#bkRows').onclick = (e) => { const b = e.target.closest('[data-del]'); if (b) { st.bk.splice(+b.dataset.del, 1); store.set('basket', st.bk); drawBasket(); } };
   $('#ver').textContent = 'v' + VERSION;
 
-  load().then(() => showTab('rank')).catch((e) => { $('#list').innerHTML = `<div class="card">자료를 못 읽었습니다: ${esc(e.message)}</div>`; });
+  // 받는 중(0.4초 넘을 때만)·실패 안내: 어느 탭에 있어도 보이게 맨 위에
+  const note = document.createElement('div'); note.className = 'card'; note.textContent = 'ETF 자료를 받는 중…';
+  const slow = setTimeout(() => $('main').prepend(note), 400);
+  load().then(() => { clearTimeout(slow); note.remove(); showTab($('.tab.on').dataset.tab); }).catch((e) => {
+    clearTimeout(slow); $('main').prepend(note);
+    note.innerHTML = `ETF 자료를 받지 못했습니다(${esc(e instanceof SyntaxError ? '받은 자료가 깨졌어요' : e.message)}).<button class="btn block" onclick="location.reload()">다시 불러오기</button>`;
+  });
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
 })();
