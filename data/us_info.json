@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "src": "Yahoo Finance (yfinance)",
  "etfs": {
   "QQQ": {
@@ -2517,13 +2517,11 @@
     ]
    ],
    "div": {
-    "ttm": 0.526,
-    "maxp": 0.526,
-    "n": 1,
+    "ttm": 0.0,
+    "maxp": null,
+    "n": 0,
     "ttm5": null,
-    "months": [
-     12
-    ],
+    "months": [],
     "first": "2022-12-23"
    },
    "yld": 0.0164
@@ -3578,13 +3576,11 @@
     ]
    ],
    "div": {
-    "ttm": 0.306,
-    "maxp": 0.306,
-    "n": 1,
+    "ttm": 0.0,
+    "maxp": null,
+    "n": 0,
     "ttm5": 0.656,
-    "months": [
-     12
-    ],
+    "months": [],
     "first": "2015-12-24"
    },
    "yld": 0.003
