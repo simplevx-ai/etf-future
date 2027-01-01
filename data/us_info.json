@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "src": "Yahoo Finance (yfinance)",
  "etfs": {
   "QQQ": {
@@ -854,52 +854,52 @@
     [
      "NVDA",
      "NVIDIA Corp",
-     17.67
+     17.53
     ],
     [
      "TSM",
      "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-     9.91
+     10.03
     ],
     [
      "AVGO",
      "Broadcom Inc",
-     6.41
+     6.51
     ],
     [
      "TXN",
      "Texas Instruments Inc",
-     6.36
+     6.28
     ],
     [
      "AMD",
      "Advanced Micro Devices Inc",
-     5.35
-    ],
-    [
-     "QCOM",
-     "Qualcomm Inc",
-     5.02
+     5.28
     ],
     [
      "ADI",
      "Analog Devices Inc",
-     4.9
+     4.86
+    ],
+    [
+     "QCOM",
+     "Qualcomm Inc",
+     4.68
     ],
     [
      "KLAC",
      "KLA Corp",
-     4.55
+     4.61
     ],
     [
      "ASML",
      "ASML Holding NV ADR",
-     4.53
+     4.4
     ],
     [
      "MU",
      "Micron Technology Inc",
-     4.13
+     4.32
     ]
    ],
    "div": {
@@ -1851,52 +1851,52 @@
     [
      "PEG",
      "Public Service Enterprise Group Inc",
-     10.9
+     10.68
     ],
     [
      "CEG",
      "Constellation Energy Corp",
-     9.73
+     9.68
     ],
     [
      "FORTUM.HE",
      "Fortum Oyj",
-     8.13
+     8.18
     ],
     [
      "CCO.TO",
      "Cameco Corp",
-     7.65
+     7.76
     ],
     [
      "1816.HK",
      "CGN Power Co Ltd Class H",
-     7.16
+     7.29
     ],
     [
      "BWXT",
      "BWX Technologies Inc",
-     6.7
+     6.81
     ],
     [
      "NXE.TO",
      "NexGen Energy Ltd",
-     5.7
+     5.74
     ],
     [
      "KAP",
      "National Atomic Co Kazatomprom JSC GDR - Regulation S",
-     5.15
+     4.95
     ],
     [
      "DML.TO",
      "Denison Mines Corp",
-     3.88
+     3.96
     ],
     [
      "OKLO",
      "Oklo Inc Class A Shares",
-     3.68
+     3.77
     ]
    ],
    "div": {
@@ -2387,52 +2387,52 @@
     [
      "APH",
      "Amphenol Corp Class A",
-     5.58
+     5.7
     ],
     [
      "PEG",
      "Public Service Enterprise Group Inc",
-     5.54
+     5.32
     ],
     [
      "AVGO",
      "Broadcom Inc",
-     5.11
+     5.14
     ],
     [
      "CEG",
      "Constellation Energy Corp",
-     4.9
+     4.78
     ],
     [
      "ETN",
      "Eaton Corp PLC",
-     4.74
+     4.65
     ],
     [
      "NVDA",
      "NVIDIA Corp",
-     4.06
-    ],
-    [
-     "CCO.TO",
-     "Cameco Corp",
-     3.85
+     3.99
     ],
     [
      "MU",
      "Micron Technology Inc",
-     3.8
+     3.93
     ],
     [
-     "PWR",
-     "Quanta Services Inc",
-     3.66
+     "CCO.TO",
+     "Cameco Corp",
+     3.82
     ],
     [
      "SKHY",
      "SK hynix Inc ADR",
-     3.63
+     3.75
+    ],
+    [
+     "PWR",
+     "Quanta Services Inc",
+     3.64
     ]
    ],
    "div": {
